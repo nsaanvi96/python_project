@@ -1,0 +1,85 @@
+{
+  "flashcards": [
+    {
+      "question": "What is The?",
+      "answer": "The goal isn't to throw away our phones forever",
+      "created": "2025-11-08T13:27:41.907426",
+      "next_review": "2025-11-08T13:27:41.907450",
+      "interval_index": 0,
+      "ease_factor": 2.5
+    },
+    {
+      "question": "Explain: The \"Power Hour\": Try to spend at least one hour of your free time doing something active",
+      "answer": "Key point from the text",
+      "created": "2025-11-08T13:27:41.907496",
+      "next_review": "2025-11-08T13:27:41.907500",
+      "interval_index": 0,
+      "ease_factor": 2.5
+    },
+    {
+      "question": "Explain: It doesn't have to be a sport",
+      "answer": "Key point from the text",
+      "created": "2025-11-08T13:27:41.907522",
+      "next_review": "2025-11-08T13:27:41.907525",
+      "interval_index": 0,
+      "ease_factor": 2.5
+    },
+    {
+      "question": "Explain: It could be walking the dog, dancing in your room, shooting hoops, or even just skateboarding around the block",
+      "answer": "Key point from the text",
+      "created": "2025-11-08T13:27:41.907541",
+      "next_review": "2025-11-08T13:27:41.907543",
+      "interval_index": 0,
+      "ease_factor": 2.5
+    },
+    {
+      "question": "Explain: Mix Social with Active: Instead of just texting a friend, ask them to meet at the park or go for a bike ride",
+      "answer": "Key point from the text",
+      "created": "2025-11-08T13:27:41.907560",
+      "next_review": "2025-11-08T13:27:41.907563",
+      "interval_index": 0,
+      "ease_factor": 2.5
+    },
+    {
+      "question": "Explain: Be the Boss of Your Screen: Set a timer for your game or social media",
+      "answer": "Key point from the text",
+      "created": "2025-11-08T13:27:41.907578",
+      "next_review": "2025-11-08T13:27:41.907581",
+      "interval_index": 0,
+      "ease_factor": 2.5
+    },
+    {
+      "question": "Explain: When it goes off, it's your cue to get up and move",
+      "answer": "Key point from the text",
+      "created": "2025-11-08T13:27:41.907596",
+      "next_review": "2025-11-08T13:27:41.907598",
+      "interval_index": 0,
+      "ease_factor": 2.5
+    },
+    {
+      "question": "Explain: You're in control, not the app",
+      "answer": "Key point from the text",
+      "created": "2025-11-08T13:27:41.907612",
+      "next_review": "2025-11-08T13:27:41.907615",
+      "interval_index": 0,
+      "ease_factor": 2.5
+    },
+    {
+      "question": "What is Final?",
+      "answer": "Final Thought: You guys are the smartest generation ever",
+      "created": "2025-11-08T13:27:41.907629",
+      "next_review": "2025-11-08T13:27:41.907632",
+      "interval_index": 0,
+      "ease_factor": 2.5
+    },
+    {
+      "question": "What is The?",
+      "answer": "The challenge is to use your smarts to also make sure your body gets the action it needs to be just as strong and healthy as your brain",
+      "created": "2025-11-08T13:27:41.907647",
+      "next_review": "2025-11-08T13:27:41.907649",
+      "interval_index": 0,
+      "ease_factor": 2.5
+    }
+  ],
+  "study_sessions": []
+}
